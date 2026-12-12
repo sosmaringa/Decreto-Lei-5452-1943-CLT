@@ -2,6 +2,8 @@
 
 Decreto-Lei nº 5.452, de 1º de maio de 1943 (Aprova a Consolidação das Leis do Trabalho — CLT) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Decreto-Lei-5452-1943-CLT/
 
 ## O áudio
